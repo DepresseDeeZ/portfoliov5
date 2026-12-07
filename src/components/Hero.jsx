@@ -114,7 +114,11 @@ export function Hero({ lang, onSelectProject }) {
           </div>
 
           <div className="hero__status">
-            <div className="status-pill meta-label">
+            <div className="status-pill meta-label" style={{ gap: '0.65rem', flexWrap: 'wrap' }}>
+              <a href="/" className="editorial-link" style={{ color: 'var(--color-accent)' }}>Quest Room</a>
+              <span aria-hidden="true" style={{ color: 'var(--color-text-muted)' }}>/</span>
+              <a href="/v3/" className="editorial-link" style={{ color: 'var(--color-text-muted)' }}>Armory 3D</a>
+              <span aria-hidden="true" style={{ color: 'var(--color-text-muted)' }}>·</span>
               <span>{copy.location}</span>
             </div>
             <span className="meta-label" style={{ color: 'var(--color-text-muted)' }}>

@@ -105,6 +105,13 @@ export function ContactSection({ lang }) {
 
         <div className="footer-colophon meta-label">
           <span>© 2026 {PROFILE.fullName}</span>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
+            <a href="/" className="editorial-link">Quest Room</a>
+            <span aria-hidden="true">/</span>
+            <a href="/v3/" className="editorial-link">Armory 3D</a>
+            <span aria-hidden="true">/</span>
+            <span style={{ color: 'var(--color-accent)' }}>Lore Codex</span>
+          </div>
           <span>{copy.location}</span>
         </div>
       </div>

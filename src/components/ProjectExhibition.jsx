@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { PROJECTS_DATA, UI_COPY } from '../data/portfolio.js';
+import { assetUrl, PROJECTS_DATA, UI_COPY } from '../data/portfolio.js';
 import { ProjectPlate } from './ProjectPlate.jsx';
 
 export function ProjectExhibition({ lang, activeProjectId, onSelectProject }) {
@@ -381,7 +381,7 @@ export function ProjectExhibition({ lang, activeProjectId, onSelectProject }) {
                   </div>
                   <div className="strip-hover-preview__media">
                     <img
-                      src={hoveredProject.preview.src}
+                      src={assetUrl(hoveredProject.preview.src)}
                       alt=""
                       width={hoveredProject.preview.width}
                       height={hoveredProject.preview.height}

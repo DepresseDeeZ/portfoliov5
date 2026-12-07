@@ -1,3 +1,6 @@
+export const assetUrl = (path) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const PROFILE = {
   name: 'Umang Raval',
   fullName: 'Umang Arvindbhai Raval',

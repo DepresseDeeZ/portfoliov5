@@ -1,4 +1,4 @@
-import { CAPABILITIES_DATA, PROFILE, UI_COPY } from '../data/portfolio.js';
+import { assetUrl, CAPABILITIES_DATA, PROFILE, UI_COPY } from '../data/portfolio.js';
 
 export function AboutSection({ lang }) {
   const copy = UI_COPY[lang];
@@ -19,7 +19,7 @@ export function AboutSection({ lang }) {
           <div className="about-portrait-col">
             <div className="about-portrait-frame" data-reveal-shutter>
               <img
-                src="/images/umang-portrait-editorial.jpg"
+                src={assetUrl('/images/umang-portrait-editorial.jpg')}
                 alt={copy.aboutPortraitAlt}
                 width={360}
                 height={480}
