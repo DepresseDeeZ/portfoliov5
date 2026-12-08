@@ -309,16 +309,27 @@ export function ProjectExhibition({ lang, activeProjectId, onSelectProject }) {
               </ul>
             </div>
 
-            <div className="project-actions">
+            <div className="project-actions" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
               <a
                 href={project.link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="action-btn"
+                className="action-btn action-btn--primary"
               >
                 <span>{project.link.label}</span>
                 <span aria-hidden="true">↗</span>
               </a>
+              {project.repo ? (
+                <a
+                  href={project.repo.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="action-btn"
+                >
+                  <span>{project.repo.label}</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              ) : null}
             </div>
           </div>
         </div>
