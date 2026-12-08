@@ -224,7 +224,6 @@ export const PROJECTS_DATA = {
         'Built the Python/FastAPI backend with feedparser, Docling/BeautifulSoup markdown extraction, OpenAI Digest & Curator agents, SQLAlchemy persistence (PostgreSQL/SQLite), and an interactive React/TypeScript reader with profile-driven ranking.',
       stack: ['Python', 'FastAPI', 'React', 'TypeScript', 'OpenAI API', 'PostgreSQL'],
       link: { label: 'Live Demo', url: 'https://umangraval.me/neuranews/' },
-      repo: { label: 'GitHub Repository', url: 'https://github.com/DepresseDeeZ/neuranews' },
       preview: {
         src: '/images/neuranews-preview.jpg',
         alt: 'NeuraNews editorial news intelligence web application interface preview',
@@ -256,7 +255,6 @@ export const PROJECTS_DATA = {
         'Built the FastAPI + SQLite backend and split-screen React/TypeScript workbench integrating Azure Document Intelligence, Azure OpenAI, python-stdnum VAT validation, fixed GL assignment, and supplier correction email drafting.',
       stack: ['Azure Document Intelligence', 'Azure OpenAI', 'FastAPI', 'React', 'SQLite'],
       link: { label: 'Live Demo', url: 'https://umangraval.me/invoiceguard/' },
-      repo: { label: 'GitHub Repository', url: 'https://github.com/DepresseDeeZ/InvoiceGuard' },
       preview: {
         src: '/images/invoiceguard-preview.jpg',
         alt: 'InvoiceGuard AI document review interface showing VAT extraction and approval controls',
@@ -287,13 +285,13 @@ export const PROJECTS_DATA = {
       contribution:
         'Built asynchronous backend workflows and structured JSON extraction using prompt engineering and backend validation, paired with reusable modular components, functional testing, and error analysis.',
       stack: ['React.js', 'Node.js', 'TypeScript', 'OpenAI API'],
-      link: { label: 'GitHub Repository', url: 'https://github.com/DepresseDeeZ/ResumeAnalyser' },
+      link: { label: 'Live App', url: 'https://resuscan-nine.vercel.app/' },
       preview: {
         src: '/images/resuscan-preview.jpg',
         alt: 'ResuScan interface showing document upload alongside structured JSON extraction',
         width: 1280,
         height: 800,
-        domain: 'github.com/DepresseDeeZ/ResumeAnalyser',
+        domain: 'resuscan-nine.vercel.app',
       },
       blueprint: {
         heading: 'Async Extraction & Schema Validation',
@@ -318,13 +316,13 @@ export const PROJECTS_DATA = {
       contribution:
         'Implemented WebRTC peer-to-peer connections and Socket.io signaling, analyzed system behavior under packet loss and unstable networks, and documented test procedures to improve reliability.',
       stack: ['Next.js', 'TypeScript', 'WebRTC', 'Socket.io', 'Node.js'],
-      link: { label: 'GitHub Repository', url: 'https://github.com/DepresseDeeZ/VirtuConnect' },
+      link: { label: 'Live App', url: 'https://virtu-connect-ivory.vercel.app/' },
       preview: {
         src: '/images/virtuconnect-preview.jpg',
         alt: 'VirtuConnect real-time peer-to-peer video collaboration web application preview',
         width: 1280,
         height: 800,
-        domain: 'github.com/DepresseDeeZ/VirtuConnect',
+        domain: 'virtu-connect-ivory.vercel.app',
       },
       blueprint: {
         heading: 'Peer Signaling & Network Resilience',
@@ -349,13 +347,13 @@ export const PROJECTS_DATA = {
       contribution:
         'Designed modular Express.js backend services, implemented JWT authentication with HTTP-only cookies and backend input validation, tuned MongoDB queries, and ran functional testing and debugging.',
       stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'HTTP-only Cookies'],
-      link: { label: 'GitHub Repository', url: 'https://github.com/DepresseDeeZ/realEstate' },
+      link: { label: 'Live App', url: 'https://real-estate-omega-five-23.vercel.app/' },
       preview: {
         src: '/images/estatehub-preview.jpg',
         alt: 'Estate Hub real estate listing platform interface preview',
         width: 1280,
         height: 800,
-        domain: 'github.com/DepresseDeeZ/realEstate',
+        domain: 'real-estate-omega-five-23.vercel.app',
       },
       blueprint: {
         heading: 'Authenticated API & Query Layer',
@@ -414,7 +412,6 @@ export const PROJECTS_DATA = {
         'Python-/FastAPI-Backend mit feedparser, Docling/BeautifulSoup-Extraktion, OpenAI Digest- & Curator-Agents, SQLAlchemy (PostgreSQL/SQLite) sowie interaktivem React-/TypeScript-Reader und Profil-Studio.',
       stack: ['Python', 'FastAPI', 'React', 'TypeScript', 'OpenAI API', 'PostgreSQL'],
       link: { label: 'Live-Demo', url: 'https://umangraval.me/neuranews/' },
-      repo: { label: 'GitHub-Repository', url: 'https://github.com/DepresseDeeZ/neuranews' },
       preview: {
         src: '/images/neuranews-preview.jpg',
         alt: 'Vorschau der NeuraNews-Webanwendung mit strukturierten KI-Zusammenfassungen',
@@ -446,7 +443,6 @@ export const PROJECTS_DATA = {
         'FastAPI-Backend und Split-Screen-React-Workbench mit Azure AI Document Intelligence, Azure OpenAI, python-stdnum USt-Prüfung, GL-Kontierung und Korrektur-E-Mail-Entwürfen.',
       stack: ['Azure Document Intelligence', 'Azure OpenAI', 'FastAPI', 'React', 'SQLite'],
       link: { label: 'Live-Demo', url: 'https://umangraval.me/invoiceguard/' },
-      repo: { label: 'GitHub-Repository', url: 'https://github.com/DepresseDeeZ/InvoiceGuard' },
       preview: {
         src: '/images/invoiceguard-preview.jpg',
         alt: 'Vorschau von InvoiceGuard AI mit Belegansicht und Mehrwertsteuerprüfung',
@@ -477,13 +473,13 @@ export const PROJECTS_DATA = {
       contribution:
         'Asynchrone Backend-Prozesse, strukturierte JSON-Extraktion mit Prompt Engineering und Backend-Validierung sowie modulare Komponenten und Funktionstests.',
       stack: ['React.js', 'Node.js', 'TypeScript', 'OpenAI API'],
-      link: { label: 'GitHub-Repository', url: 'https://github.com/DepresseDeeZ/ResumeAnalyser' },
+      link: { label: 'Live-App', url: 'https://resuscan-nine.vercel.app/' },
       preview: {
         src: '/images/resuscan-preview.jpg',
         alt: 'Vorschau von ResuScan mit Dokumentenansicht und extrahiertem JSON',
         width: 1280,
         height: 800,
-        domain: 'github.com/DepresseDeeZ/ResumeAnalyser',
+        domain: 'resuscan-nine.vercel.app',
       },
       blueprint: {
         heading: 'Asynchrone Extraktion & Validierung',
@@ -508,13 +504,13 @@ export const PROJECTS_DATA = {
       contribution:
         'Umsetzung von WebRTC und Socket.io-Signaling, Analyse des Systemverhaltens bei Paketverlusten und instabilen Netzen sowie Dokumentation der Testverfahren.',
       stack: ['Next.js', 'TypeScript', 'WebRTC', 'Socket.io', 'Node.js'],
-      link: { label: 'GitHub-Repository', url: 'https://github.com/DepresseDeeZ/VirtuConnect' },
+      link: { label: 'Live-App', url: 'https://virtu-connect-ivory.vercel.app/' },
       preview: {
         src: '/images/virtuconnect-preview.jpg',
         alt: 'Vorschau der Echtzeit-Videoplattform VirtuConnect',
         width: 1280,
         height: 800,
-        domain: 'github.com/DepresseDeeZ/VirtuConnect',
+        domain: 'virtu-connect-ivory.vercel.app',
       },
       blueprint: {
         heading: 'Signaling & Netzwerkstabilität',
@@ -539,13 +535,13 @@ export const PROJECTS_DATA = {
       contribution:
         'Modulare Express.js-Backend-Dienste, JWT-Authentifizierung mit HTTP-only-Cookies und Eingabevalidierung, Optimierung von MongoDB-Zugriffen sowie Funktionstests und Debugging.',
       stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'HTTP-only Cookies'],
-      link: { label: 'GitHub-Repository', url: 'https://github.com/DepresseDeeZ/realEstate' },
+      link: { label: 'Live-App', url: 'https://real-estate-omega-five-23.vercel.app/' },
       preview: {
         src: '/images/estatehub-preview.jpg',
         alt: 'Vorschau der Immobilienplattform Estate Hub',
         width: 1280,
         height: 800,
-        domain: 'github.com/DepresseDeeZ/realEstate',
+        domain: 'real-estate-omega-five-23.vercel.app',
       },
       blueprint: {
         heading: 'Authentifizierte API & Query-Schicht',
