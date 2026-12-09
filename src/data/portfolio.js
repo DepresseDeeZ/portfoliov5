@@ -48,10 +48,10 @@ export const UI_COPY = {
     ctaContact: 'Get in Touch',
     heroIndexLabel: 'Featured Projects [01–04]',
     heroIndexItems: [
-      { id: 'arbeitslos', index: '01', title: 'Arbeitslos', tag: 'Full-Stack' },
-      { id: 'neuranews', index: '02', title: 'NeuraNews', tag: 'AI News' },
-      { id: 'invoiceguard', index: '03', title: 'InvoiceGuard AI', tag: 'Document AI' },
-      { id: 'resuscan', index: '04', title: 'ResuScan', tag: 'LLM Pipeline' },
+      { id: 'spurframe', index: '01', title: 'SPURFRAME', tag: '523-Tool Studio' },
+      { id: 'arbeitslos', index: '02', title: 'Arbeitslos', tag: 'Full-Stack' },
+      { id: 'neuranews', index: '03', title: 'NeuraNews', tag: 'AI News' },
+      { id: 'invoiceguard', index: '04', title: 'InvoiceGuard AI', tag: 'Document AI' },
     ],
     workKicker: '01 / Selected Projects',
     workTitlePrefix: 'Systems built, tested, ',
@@ -128,10 +128,10 @@ export const UI_COPY = {
     ctaContact: 'Kontakt aufnehmen',
     heroIndexLabel: 'Projektindex [01–04]',
     heroIndexItems: [
-      { id: 'arbeitslos', index: '01', title: 'Arbeitslos', tag: 'Full-Stack' },
-      { id: 'neuranews', index: '02', title: 'NeuraNews', tag: 'KI-News' },
-      { id: 'invoiceguard', index: '03', title: 'InvoiceGuard AI', tag: 'Dokumenten-KI' },
-      { id: 'resuscan', index: '04', title: 'ResuScan', tag: 'LLM-Pipeline' },
+      { id: 'spurframe', index: '01', title: 'SPURFRAME', tag: '523-Tool-Studio' },
+      { id: 'arbeitslos', index: '02', title: 'Arbeitslos', tag: 'Full-Stack' },
+      { id: 'neuranews', index: '03', title: 'NeuraNews', tag: 'KI-News' },
+      { id: 'invoiceguard', index: '04', title: 'InvoiceGuard AI', tag: 'Dokumenten-KI' },
     ],
     workKicker: '01 / Ausgewählte Projekte',
     workTitlePrefix: 'Entwickelt, getestet ',
@@ -181,8 +181,39 @@ export const UI_COPY = {
 export const PROJECTS_DATA = {
   en: [
     {
-      id: 'arbeitslos',
+      id: 'spurframe',
       index: '01',
+      year: '12/2026',
+      category: 'Client-Side Studio & Toolbox',
+      title: 'SPURFRAME',
+      subtitle: 'Privacy-first 523-tool browser studio with local 4K video pipeline',
+      summary:
+        'Statically exported Next.js creative suite running 523 image, PDF, CSV/JSON/SQL, developer, design, cryptography, audio DSP, and media utilities 100% locally in browser memory, paired with a local FastAPI + yt-dlp Link Studio companion.',
+      contribution:
+        'Built a unified single-source tool registry (549 static pages), PDF.js/pdf-lib document engine, Web Crypto AES-256-GCM/TOTP/RSA workbench, Web Audio DSP synthesizer, GSAP ScrollSmoother motion system, and local-only FastAPI media engine.',
+      stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'GSAP', 'PDF-lib', 'FastAPI'],
+      link: { label: 'Live Studio', url: 'https://spurframe.umangraval.me/' },
+      preview: {
+        src: '/images/spurframe-preview.jpg',
+        alt: 'SPURFRAME creative browser studio hero interface with interactive tool deck',
+        width: 1280,
+        height: 800,
+        domain: 'spurframe.umangraval.me',
+      },
+      blueprint: {
+        heading: 'Zero-Upload Browser & Local Engine Split',
+        nodes: [
+          { label: '01 / Tool Registry', detail: 'Single typed registry drives 523 static routes, Fuse.js search, and IndexedDB file routing.' },
+          { label: '02 / Client Memory', detail: 'Canvas 2D, pdfjs-dist, @cantoo/pdf-lib, JSZip, and Web Audio process files strictly offline.' },
+          { label: '03 / Web Crypto', detail: 'Local AES-256-GCM encryption, HS256 JWT signing, RSA PEM keys, and RFC 6238 TOTP codes.' },
+          { label: '04 / Link Studio', detail: 'Optional localhost FastAPI + yt-dlp companion handles 480p-4K media without public proxying.' },
+        ],
+        contract: 'Typed Registry -> Client Canvas / PDF / WebCrypto -> Optional Localhost FastAPI',
+      },
+    },
+    {
+      id: 'arbeitslos',
+      index: '02',
       year: '11/2026',
       category: 'Job Discovery & Data Pipeline',
       title: 'Arbeitslos',
@@ -213,7 +244,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'neuranews',
-      index: '02',
+      index: '03',
       year: '09/2026',
       category: 'Automated News Platform',
       title: 'NeuraNews',
@@ -244,7 +275,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'invoiceguard',
-      index: '03',
+      index: '04',
       year: '09/2026',
       category: 'Hybrid Document AI',
       title: 'InvoiceGuard AI',
@@ -275,7 +306,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'resuscan',
-      index: '04',
+      index: '05',
       year: '10/2025',
       category: 'LLM Document Processing',
       title: 'ResuScan',
@@ -306,7 +337,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'virtuconnect',
-      index: '05',
+      index: '06',
       year: '05/2025',
       category: 'Real-Time Communication',
       title: 'VirtuConnect',
@@ -337,7 +368,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'estatehub',
-      index: '06',
+      index: '07',
       year: '07/2024 – 09/2024',
       category: 'Secure Full-Stack Web App',
       title: 'Estate Hub',
@@ -369,8 +400,39 @@ export const PROJECTS_DATA = {
   ],
   de: [
     {
-      id: 'arbeitslos',
+      id: 'spurframe',
       index: '01',
+      year: '12/2026',
+      category: 'Clientseitiges Kreativstudio',
+      title: 'SPURFRAME',
+      subtitle: 'Datenschutzorientiertes 523-Tool-Browserstudio & lokale 4K-Pipeline',
+      summary:
+        'Statisch exportierte Next.js-Suite mit 523 lokalen Browser-Werkzeugen für Bilder, PDF, Daten, Entwicklung, Design, Kryptografie, Audio-DSP und Medien sowie einer lokalen FastAPI- + yt-dlp-Erweiterung.',
+      contribution:
+        'Entwickelte ein zentrales Tool-Register (549 statische Seiten), PDF.js/pdf-lib-Engine, Web-Crypto-AES-256-GCM/TOTP/RSA-Suite, Web-Audio-Synthesizer, GSAP-ScrollSmoother-Choreografie und ein rein lokales FastAPI-Backend.',
+      stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'GSAP', 'PDF-lib', 'FastAPI'],
+      link: { label: 'Live-Studio', url: 'https://spurframe.umangraval.me/' },
+      preview: {
+        src: '/images/spurframe-preview.jpg',
+        alt: 'Vorschau der SPURFRAME-Oberfläche mit interaktivem Werkzeug-Deck',
+        width: 1280,
+        height: 800,
+        domain: 'spurframe.umangraval.me',
+      },
+      blueprint: {
+        heading: 'Zero-Upload-Browser- & Lokal-Engine-Architektur',
+        nodes: [
+          { label: '01 / Tool-Register', detail: 'Typisiertes Register steuert 523 Routen, Fuse.js-Suche und IndexedDB-Routing.' },
+          { label: '02 / Browser-RAM', detail: 'Canvas 2D, pdfjs-dist, @cantoo/pdf-lib, JSZip und Web Audio verarbeiten lokal.' },
+          { label: '03 / Web Crypto', detail: 'Lokale AES-256-GCM-Verschlüsselung, HS256-JWTs, RSA-Keys und TOTP-Codes.' },
+          { label: '04 / Link Studio', detail: 'Optionale lokale FastAPI + yt-dlp-App lädt 480p-4K Medien ohne öffentlichen Proxy.' },
+        ],
+        contract: 'Typisiertes Register -> Canvas / PDF / WebCrypto -> Optionale lokale FastAPI',
+      },
+    },
+    {
+      id: 'arbeitslos',
+      index: '02',
       year: '11/2026',
       category: 'Jobsuche & Datenpipeline',
       title: 'Arbeitslos',
@@ -401,7 +463,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'neuranews',
-      index: '02',
+      index: '03',
       year: '09/2026',
       category: 'KI-gestützte Nachrichtenplattform',
       title: 'NeuraNews',
@@ -432,7 +494,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'invoiceguard',
-      index: '03',
+      index: '04',
       year: '09/2026',
       category: 'Hybride Dokumenten-KI',
       title: 'InvoiceGuard AI',
@@ -463,7 +525,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'resuscan',
-      index: '04',
+      index: '05',
       year: '10/2025',
       category: 'LLM-Dokumentenverarbeitung',
       title: 'ResuScan',
@@ -494,7 +556,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'virtuconnect',
-      index: '05',
+      index: '06',
       year: '05/2025',
       category: 'Echtzeitkommunikation',
       title: 'VirtuConnect',
@@ -525,7 +587,7 @@ export const PROJECTS_DATA = {
     },
     {
       id: 'estatehub',
-      index: '06',
+      index: '07',
       year: '07/2024 – 09/2024',
       category: 'Sichere Full-Stack-Webapp',
       title: 'Estate Hub',
